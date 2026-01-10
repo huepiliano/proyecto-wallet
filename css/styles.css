@@ -1,0 +1,14 @@
+body {
+    padding: 20px;
+}
+
+.login-container {
+    max-width: 400px;
+}
+.deposit-container {
+    max-width: 400px;
+}
+li.transactions-list-item {
+    display: flex;
+    justify-content: space-between;
+}
