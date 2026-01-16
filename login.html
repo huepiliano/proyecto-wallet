@@ -1,32 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
   <title>Wallet - Login</title>
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container login-container">
-    <div class="row justify-content-center">
-        <div class="col-auto">
-    <h1>Alke Wallet</h1>
-    <h2>Login</h2>
-    <form>
-      <div class="form-group">
-        <label for="email">Email:</label>
-        <input type="email" class="form-control" id="email" placeholder="Enter email">
-      </div>
-      <div class="form-group">
-        <label for="password">Password:</label>
-        <input type="password" class="form-control" id="password" placeholder="Enter password">
-      <button type="submit" class="btn btn-primary">Login</button>
-      </div>
-    </form>
-    <a href="menu.html" class="btn btn-secondary">Ir al Menú Principal</a>
+  <div id="alertContainer" class="container mt-3"></div>
+  <div class="container-fluid login-container">
+    <div class="row min-vh-100 align-items-center justify-content-center">
+      <div class="col-12 col-md-4">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <div class="text-center mb-4">
+              <div class="wallet-logo mb-2">W</div>
+              <h4 class="font-weight-bold mb-0">Alke Wallet</h4>
+              <small class="text-muted">Acceso seguro</small>
+            </div>
+            <form id="loginForm">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  class="form-control form-control-lg"
+                  id="email"
+                  placeholder="Ingresa tu email"
+                  required
+                >
+              </div>
+              <div class="form-group">
+                <label for="password">Clave</label>
+                <input
+                  type="password"
+                  class="form-control form-control-lg"
+                  id="password"
+                  placeholder="Ingresa tu contraseña"
+                  required
+                >
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Login
+              </button>
+            </form>
+            <a href="menu.html" class="btn btn-outline-secondary btn-block mt-3">
+              Ir al Menú Principal
+            </a>
+          </div>
         </div>
       </div>
-   </div>
+    </div>
+  </div>
+  <!-- SCRIPTS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

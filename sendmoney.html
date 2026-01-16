@@ -1,41 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  <title>Wallet - Transferir</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet - Enviar dinero</title>
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container sendmoney-container">
-    <h2>Enviar Dinero</h2>
-    <form>
-      <div class="form-group">
-        <label for="searchContact">Buscar en la agenda de transferencias:</label>
-        <input type="text" class="form-control" id="searchContact" placeholder="Search contact">
+  <div id="alertContainer"></div>
+  <div class="container-fluid sendmoney-container">
+    <div class="row min-vh-100 align-items-center justify-content-center">
+      <div class="col-12 col-md-6 col-lg-5">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h4 class="text-center font-weight-bold mb-1">Enviar dinero</h4>
+            <p class="text-center text-muted mb-4">
+              Selecciona un destinatario e ingresa el monto
+            </p>
+            <form id="sendForm">
+              <div class="form-group">
+                <label for="recipient">Destinatario</label>
+                <select id="recipient" class="form-control form-control-lg">
+                  <option selected disabled>Selecciona un contacto</option>
+                  <option>Victoria Cabrera - BancoEstado</option>
+                  <option>Valentina Cabrera - Banco de Chile</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sendAmount">Monto a enviar</label>
+                <input
+                  type="number"
+                  class="form-control form-control-lg"
+                  id="sendAmount"
+                  placeholder="$0"
+                >
+                <small class="form-text text-muted">
+                  El dinero se transferirá de forma inmediata
+                </small>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block mt-4">
+                Enviar dinero
+              </button>
+            </form>
+            <a href="menu.html" class="btn btn-outline-secondary btn-block mt-3">
+              Volver al menú
+            </a>
+          </div>
+        </div>
       </div>
-      <button type="submit" class="btn btn-primary">Agregar nuevo contacto</button>
-    </form>
- <h3>Contactos</h3>
-  <ul id="contactList" class="list-group">
-    <li class="list-group-item">
-      <div class="contact-info">
-        <span class="contact-name">Victoria Cabrera</span>
-        <span class="Alias">Vicky</span>
-        <span class="contact-details">Número de Cuenta: 123456789, Banco: BancoEstado</span>
+    </div>
+        <div class="row mt-4">
+      <div class="col-12 text-right">
+        <button id="logoutBtn" class="btn btn-outline-danger">
+          Cerrar sesión
+        </button>
       </div>
-    </li>
-    <li class="list-group-item">
-      <div class="contact-info">
-        <span class="contact-name">Valentina Cabrera</span>
-        <span class="Alias">Vale</span>
-        <span class="contact-details">Número de Cuenta: 987654321, Banco: Banco de Chile</span>
-      </div>
-    </li>
-  </ul>
-      <button class="btn btn-primary">Enviar dinero</button>
-    <a href="menu.html" class="btn btn-secondary">Volver al Menú Principal</a>
+    </div>
   </div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

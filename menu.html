@@ -1,22 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  <title>Wallet - Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet - Menú</title>
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container menu-container">
-    <h2>Menú Principal</h2>
-    <div class="form-group">
-      <label for="balance">Saldo:</label>
-      <h3>$60000</h3>
+  <div id="alertContainer"></div>
+  <div class="container-fluid menu-container">
+    <div class="row min-vh-100 justify-content-center pt-5">
+      <div class="col-12 col-md-6 mb-4">
+        <div class="card shadow-sm">
+          <div class="card-body text-center">
+            <p class="text-muted mb-1">Saldo disponible</p>
+            <h2 class="font-weight-bold" id="saldoTexto">$0</h2>
+          </div>
+        </div>
+      </div>
+      <div class="col-12">
+        <div class="row text-center">
+          <div class="col-12 col-md-4 mb-3">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Depositar</h5>
+                <p class="card-text text-muted">Agregar dinero a tu cuenta</p>
+                <a href="deposit.html" class="btn btn-primary btn-block">Ir</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 mb-3">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Enviar</h5>
+                <p class="card-text text-muted">Transferir dinero</p>
+                <a href="sendmoney.html" class="btn btn-primary btn-block">Ir</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 mb-3">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Movimientos</h5>
+                <p class="card-text text-muted">Historial de transacciones</p>
+                <a href="transactions.html" class="btn btn-primary btn-block">Ir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <a href="deposit.html" class="btn btn-primary">Depositar</a>
-    <a href="sendmoney.html" class="btn btn-primary">Enviar Dinero</a>
-    <a href="transactions.html" class="btn btn-primary">Últimos Movimientos</a>
+    <div class="row mt-4">
+      <div class="col-12 text-right">
+        <button id="logoutBtn" class="btn btn-outline-danger">
+          Cerrar sesión
+        </button>
+      </div>
   </div>
+  </div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,46 +1,75 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  <title>Wallet - Transacciones</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet - Movimientos</title>
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container transactions-container">
-    <h2>Últimos Movimientos</h2>
-    <ul class="list-group">
-      <li class="list-group-item d-flex justify-content-between">
-        <strong>Transacción</strong>
-        <strong>Monto</strong>
-        <strong>Fecha</strong></li>
-      <li class="list-group-item d-flex justify-content-between text-danger">
-        <span class="w-25">Compra en línea</span>
-        <span class="w-25 text-center">$50.00</span>
-        <small>2023-04-15</small></li>
-      <li class="list-group-item d-flex justify-content-between text-danger">
-        <span class="w-25">Depósito</span>
-        <span class="w-25 text-center">$100.00</span>
-        <small>2023-04-16</small></li>
-      <li class="list-group-item d-flex justify-content-between text-success">
-        <span class="w-25">Transferencia recibida</span>
-        <span class="w-25 text-center">$75.00</span>
-        <small>2023-04-17</small></li>
-      <li class="list-group-item d-flex justify-content-between text-danger">
-        <span class="w-25">Compra en línea</span>
-        <span class="w-25 text-center">$5550.00</span>
-        <small>2023-04-18</small></li>
-      <li class="list-group-item d-flex justify-content-between text-success">
-        <span class="w-25">Depósito misma cuenta</span>
-        <span class="w-25 text-center">$10500.00</span>
-        <small>2023-04-19</small></li>
-      <li class="list-group-item d-flex justify-content-between text-success">
-        <span class="w-25">Transferencia recibida</span>
-        <span class="w-25 text-center">$7575.00</span>
-        <small>2023-04-20</small></li>
-    </ul>
-    <a href="menu.html" class="btn btn-secondary">Volver al Menú Principal</a>
+  <div id="alertContainer"></div>
+  <div class="container-fluid transactions-container">
+    <div class="row min-vh-100 justify-content-center pt-5">
+      <div class="col-12 col-md-8 col-lg-7">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h4 class="text-center font-weight-bold mb-1">Últimos movimientos</h4>
+            <p class="text-center text-muted mb-4">
+              Historial reciente de tu cuenta
+            </p>
+            <div class="table-responsive">
+              <table class="table table-striped mb-0">
+                <thead class="thead-light">
+                  <tr>
+                    <th>Transacción</th>
+                    <th class="text-right">Monto</th>
+                    <th class="text-right">Fecha</th>
+                  </tr>
+                </thead>
+                <tbody id="transactionsTable">
+                  <!-- Example static rows; these will be dynamically populated via JavaScript
+                  <tr>
+                    <td>Depósito</td>
+                    <td class="text-right text-success">+$10.500</td>
+                    <td class="text-right">15-04-2023</td>
+                  </tr>
+                  <tr>
+                    <td>Compra en línea</td>
+                    <td class="text-right text-danger">- $5.550</td>
+                    <td class="text-right">14-04-2023</td>
+                  </tr>
+                  <tr>
+                    <td>Transferencia recibida</td>
+                    <td class="text-right text-success">+$7.575</td>
+                    <td class="text-right">13-04-2023</td>
+                  </tr>
+                  <tr>
+                    <td>Envío de dinero</td>
+                    <td class="text-right text-danger">- $50.000</td>
+                    <td class="text-right">12-04-2023</td>
+                  </tr>
+                -->
+                </tbody>
+              </table>
+            </div>
+            <a href="menu.html" class="btn btn-outline-secondary btn-block mt-4">
+              Volver al menú
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+        <div class="row mt-4">
+      <div class="col-12 text-right">
+        <button id="logoutBtn" class="btn btn-outline-danger">
+          Cerrar sesión
+        </button>
+      </div>
   </div>
+  </div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

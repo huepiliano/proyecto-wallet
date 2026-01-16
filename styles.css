@@ -1,0 +1,87 @@
+body {
+    padding: 20px;
+}
+.login-container .card{
+    max-width: 400px;
+    margin:auto;
+}
+.login-container .card-body {
+    padding: 2rem;
+}
+.login-container h3 {
+    letter-spacing: 0.5px;
+}
+.login-container {
+    background-color: #f5f7fa;
+}
+.login-container .card {
+  border-radius: 12px;
+}
+.login-container label {
+  font-weight: 500;
+}
+.login-header {
+  background-color: #0d6efd;
+  padding: 1.2rem;
+  border-radius: 8px;
+}
+li.transactions-list-item {
+    display: flex;
+    justify-content: space-between;
+}
+.menu-container {
+    background-color: #f5f7fa;
+}
+.menu-container .card {
+    border-radius: 12px;
+}
+.deposit-container {
+    background-color: #f5f7fa;
+}
+.sendmoney-container {
+    background-color: #f5f7fa;
+}
+.transactions-container {
+    background-color: #f5f7fa;
+}
+
+.wallet-logo {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+|Fondo de la página
+
+.login-container,
+.menu-container,
+.transactions-container {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #0f2027,
+    #203a43,
+    #2c5364
+  );
+  background-attachment: fixed;
+}
+
+.card {
+  background-color: #ffffff;
+    border-radius: 12px;
+}

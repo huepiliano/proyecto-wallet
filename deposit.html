@@ -1,20 +1,57 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Wallet - Depositar</title>
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container deposit-container">
-    <h2>Depositar Dinero</h2>
-    <form>
-      <div class="form-group">
-        <label for="depositAmount">Monto a depositar:</label>
-        <input type="number" class="form-control" id="depositAmount" placeholder="Ingresa el monto">
+  <div id="alertContainer"></div>
+  <div class="container-fluid deposit-container">
+    <div class="row min-vh-100 align-items-center justify-content-center">
+      <div class="col-12 col-md-5 col-lg-4">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h4 class="text-center font-weight-bold mb-1">Depositar dinero</h4>
+            <p class="text-center text-muted mb-4">
+              Ingresa el monto que deseas agregar a tu cuenta
+            </p>
+            <form id="depositForm">
+              <div class="form-group">
+                <label for="amount">Monto a depositar</label>
+                <input
+                  type="number"
+                  class="form-control form-control-lg"
+                  id="depositAmount"
+                  placeholder="$0"
+                >
+                <small class="form-text text-muted">
+                  El monto se acreditará de forma inmediata
+                </small>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block mt-4">
+                Confirmar depósito
+              </button>
+            </form>
+            <a href="menu.html" class="btn btn-outline-secondary btn-block mt-3">
+              Volver al menú
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+        <div class="row mt-4">
+      <div class="col-12 text-right">
+        <button id="logoutBtn" class="btn btn-outline-danger">
+          Cerrar sesión
+        </button>
       </div>
   </div>
+  </div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
